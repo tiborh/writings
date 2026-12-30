@@ -20,7 +20,9 @@ official manual. Read the appliance's supplied safety instructions as well.
 
 | Document | Purpose |
 | --- | --- |
-| [This guide](README.md) | Shared fundamentals, model controls, source register and current conclusions |
+| [This guide](README.md) | Shared fundamentals, Tefal controls, source register and current conclusions |
+| [Philips NA540 / NA541 / NA543](philips_na540_na541_na543.md) | Equipment profile: dry air frying, steam-assisted browning and steam-only cooking |
+| [Tefal Classic 2 rice cooker (RK102811)](tefal_classic_2_rk102811.md) | Equipment profile: fresh rice, automatic Keep Warm and basket steaming |
 | [Learning log](easy_fry_learning.md) | Almond and walnut results, storage, sensory observations; cashew plan and missing trial parameters |
 | [Reheating refrigerated rice](reheating_rice.md) | 2026-10-18 assessment: unverified cold glass not recommended for fryer; conditional microwave alternative and rice safety |
 | [Microwave knowledge base](../microwave/README.md) | Corrected model: Gorenje MO 4250 CLI, 700 W microwave / 800 W grill; English manual available; earlier references superseded |
@@ -50,15 +52,17 @@ pages are linked and summarised here, not archived in full.
 - All supplied web links are registered below, including the inaccessible
   Mahnaz Food page. No further access attempts are needed to use this guide.
 - Start a later session with this guide, then read the learning log.
-  The original attachments are outside the repository; their text-based
-  conversions are included here. This is a working collection, not a
-  verbatim archive of the conversation or every external page.
+  For steam-capable cooking or fresh rice, see the Philips and rice cooker
+  profiles in the collection map. The original Easy Fry attachments are
+  outside the repository; their text-based conversions are included here.
+  This is a working collection, not a verbatim archive of the conversation
+  or every external page.
 
 ## Evidence rules
 
 | Label | Meaning | How to use it |
 | --- | --- | --- |
-| Manufacturer | Instructions in the supplied Tefal manual, source M1 | Primary reference for this appliance; exact-model safety instructions take precedence |
+| Manufacturer | Official instructions for the appliance in use (M1 for the Tefal Easy Fry XL Surface) | Primary reference; exact-model safety instructions take precedence |
 | Recipe | Suggestions from reviewed external recipe/storage pages, sources R1-R6 where accessible | Starting points, not model-specific guarantees; R5 is unreviewed |
 | Observed | Feedback explicitly reported in the experiment log, source E1 | Evidence about that trial only |
 | Proposed | A synthesis or an untested next step | Test and record before calling it successful |
@@ -68,10 +72,18 @@ When sources disagree, preserve the disagreement rather than silently
 combining values. A preset default, a manual recipe-table entry and a
 successful personal setting are different things.
 
-For future recommendations, consider the available
-[microwave](../microwave/README.md), not just the air fryer. Moist
-leftovers may suit microwave reheating better; crisping and nut roasting
-generally favour the air fryer. Check container compatibility either way.
+For future recommendations, choose the appliance and mode before choosing
+settings. Use dry air frying for crisping or roasting nuts, and consider the
+[microwave](../microwave/README.md) for moist leftovers. The
+[Philips](philips_na540_na541_na543.md) adds steam-only cooking for foods such
+as broccoli and dumplings, and Steamfry when you want browning without drying
+out the food. Choose the [Tefal Classic 2 rice cooker](tefal_classic_2_rk102811.md)
+for fresh rice, especially when you want to steam a small side at the same
+time. Keep Warm is for freshly cooked rice, not for reheating
+[refrigerated rice](reheating_rice.md). The model-specific controls,
+settings, and trial results below are for the Tefal Easy Fry XL Surface;
+don't transfer them directly to other appliances. Check container
+compatibility for whichever appliance you use.
 
 ## 1. What an air fryer does
 
