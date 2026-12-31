@@ -23,6 +23,7 @@ official manual. Read the appliance's supplied safety instructions as well.
 | [This guide](README.md) | Shared fundamentals, Tefal controls, source register and current conclusions |
 | [Philips NA540 / NA541 / NA543](philips_na540_na541_na543.md) | Equipment profile: dry air frying, steam-assisted browning and steam-only cooking |
 | [Tefal Classic 2 rice cooker (RK102811)](tefal_classic_2_rk102811.md) | Equipment profile: fresh rice, automatic Keep Warm and basket steaming |
+| [Bacon-wrapped sausages and Steamfry mushrooms](bacon_wrapped_sausages_and_mushrooms.md) | Tested meal: thin bacon rashers, extra time for the wraps, and white button mushrooms without added salt |
 | [Learning log](easy_fry_learning.md) | Almond and walnut results, storage, sensory observations; cashew plan and missing trial parameters |
 | [Reheating refrigerated rice](reheating_rice.md) | 2026-10-18 assessment: unverified cold glass not recommended for fryer; conditional microwave alternative and rice safety |
 | [Microwave knowledge base](../microwave/README.md) | Corrected model: Gorenje MO 4250 CLI, 700 W microwave / 800 W grill; English manual available; earlier references superseded |
